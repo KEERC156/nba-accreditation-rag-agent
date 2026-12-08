@@ -1,0 +1,4 @@
+ibm-watsonx-ai
+pypdf
+python-dotenv
+streamlit
